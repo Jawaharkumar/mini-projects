@@ -1,15 +1,25 @@
-/* .Main{
+.Main {
   display: flex;
   justify-content: center;
   align-items: center;
   height: 100vh;
   flex-direction: column;
-  
+
 }
-.form{
- 
+
+.form {
+  display: flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
- 
-} */
+  gap: 15px;
+}
+
+.login {
+  width: 300px;
+  box-shadow: 20px 10px 25px gray;
+  border: 2px solid black;
+  padding: 20px;
+  margin: 100px auto;
+  border-radius: 10px;
+}
