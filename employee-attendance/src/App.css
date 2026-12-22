@@ -1,25 +1,75 @@
-.Main {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-  flex-direction: column;
-
-}
-
-.form {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  gap: 15px;
-}
-
 .login {
   width: 300px;
-  box-shadow: 20px 10px 25px gray;
+  box-shadow: 20px 10px 25px lightblue;
   border: 2px solid black;
   padding: 20px;
   margin: 100px auto;
   border-radius: 10px;
+  text-align: center;
+  height: 50vh;
+
+}
+
+.heading {
+  text-align: center;
+}
+
+.btnlogin {
+  margin-right: 30px;
+  border-radius: 10px;
+  background-color: #0077BE;
+  color: white;
+
+}
+
+.forgetbtn {
+  margin-left: 30px;
+  border-radius: 10px;
+  background-color: #64748B;
+  color: white;
+
+  /* LOGINPAGE INPUT     */
+}
+
+.useNam {
+  border-radius: none;
+}
+
+.pwd {
+  border-radius: none;
+}
+
+/* LOGINPAGE LABEL */
+.lab {
+  margin-right: 100px;
+}
+
+.lab1 {
+  margin-right: 100px;
+}
+
+/* EMPDETAILS PAGE */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.form-group {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  margin-left: 15px;
+  
+}
+
+.container h2 {
+  text-align: center;
+}
+.form-button{
+
+
+    display: flex;
+    margin-left: 170px;
+    gap: 70px;
+
 }

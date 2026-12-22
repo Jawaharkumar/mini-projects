@@ -4,52 +4,41 @@ import { useNavigate } from 'react-router-dom';
 
 function LoginPage() {
 
-  const [UserName, setUserName] = useState('jawahar');
-  const [Password, setPassword] = useState('4321');
+  const [UserName, setUserName] = useState('');
+  const [Password, setPassword] = useState('');
 
   const navigate = useNavigate();
 
   const Enter = (event) => {
     event.preventDefault();
-
-    console.log(UserName);
-    console.log(Password);
-
-    navigate("/CheckIn");
+    const correctUserName = "offical";
+    const correctPassword = "321";
+    UserName === correctUserName && Password === correctPassword ? navigate("/EmpDetails") : alert("invalid");
   };
 
   return (
     <div>
-      <h2>LOGIN Page</h2>
-
       <form className="login" onSubmit={Enter}>
-
-        <label>UserName:</label>
-
-        <input type="text"
+        <h2 className="heading">LOGIN PAGE</h2><br/>
+        <label className='lab'>Username:</label><br />
+        <input className="useNam" type="text"
           value={UserName}
           onChange={event => setUserName(event.target.value)}
-          placeholder="Enter username"
+          placeholder="Enter username" autoFocus
           required
-        />
-
-        <br /><br />
-
-        <label>Password:</label>
-
-        <input
+        /> <br /><br />
+        <label className='lab1'>Password:</label><br />
+        <input className='pwd'
           type="password"
           value={Password}
           onChange={event => setPassword(event.target.value)}
           placeholder="Enter pwd"
           required
-        />
+        /><br /><br />
 
-        <br /><br />
+        <button className="btnlogin" type="submit">LOGIN</button>
 
-        <button type="submit">LOGIN</button>
-
-        <button type="button">Forgot?</button>
+        <button className="forgetbtn" type="button">Forgot?</button>
 
       </form>
     </div>
