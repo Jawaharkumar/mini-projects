@@ -2,7 +2,7 @@
 import './App.css';
 import EmpDetails from './components/EmpDetails';
 import LoginPage from './components/LoginPage';
-import Update from './components/Update';
+import Register from './components/Register';
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 
 function App() {
@@ -12,7 +12,7 @@ function App() {
         <Routes>
           <Route path="/EmpDetails" element={<EmpDetails />} />
           <Route path="/LoginPage" element={<LoginPage />} />
-          <Route path="/Update" element={<Update />} />
+          <Route path="/Register" element={<Register />} />
 
         </Routes>
       </BrowserRouter>
